@@ -2,7 +2,7 @@ RwLoadSpecificationV2 {
   #specName: 'Aconcagua',
   #projectName : 'Aconcagua',
   #gitUrl : 'https://github.com/ba-st/Aconcagua.git',
-  #revision : 'v11',
+  #revision : 'v12',
   #projectSpecFile : 'rowan/project.ston',
   #componentNames : [
     'Deployment',
