@@ -81,11 +81,11 @@ BaselineOfChalten >> setUpCorePackages: spec [
 BaselineOfChalten >> setUpDependencies: spec [
 
   spec
-    baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v8' ];
+    baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v9' ];
     project: 'Buoy-SUnit' copyFrom: 'Buoy' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
 
   spec
-    baseline: 'Aconcagua' with: [ spec repository: 'github://ba-st/Aconcagua:v11' ];
+    baseline: 'Aconcagua' with: [ spec repository: 'github://ba-st/Aconcagua:v12' ];
     project: 'Aconcagua-Deployment' copyFrom: 'Aconcagua' with: [ spec loads: 'Deployment' ];
     project: 'Aconcagua-Tools' copyFrom: 'Aconcagua' with: [ spec loads: 'Tools' ]
 ]
